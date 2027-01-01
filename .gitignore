@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vercel/
+
+# Generated standalone previews
+Lalit-Mahajan-*.html
+.env
+.env.local
